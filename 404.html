@@ -3,30 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Globewire | Coming soon</title>
-<meta name="description" content="Globewire: global news, coming soon.">
+<title>Globewire | Page not found</title>
+<meta name="description" content="Globewire: the world&rsquo;s news, on the wire. Coming soon.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light only">
-<meta name="theme-color" content="#071941">
+<meta name="theme-color" content="#f6f3ec">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-:root{--navy:#071941;--ink:#2b3a55;--yellow:#F5C518;--bg:#F3F5F8;--card:#fff}
 *,*::before,*::after{box-sizing:border-box}
-html{color-scheme:light only;background:var(--bg)}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem;background:radial-gradient(60rem 30rem at 50% -10%,#fff 0,var(--bg) 70%);color:var(--navy);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
-main{width:100%;max-width:36rem;background:var(--card);border-radius:1.5rem;border-left:.5rem solid var(--yellow);padding:clamp(2rem,6vw,3.5rem);box-shadow:0 1px 2px rgba(7,25,65,.05),0 14px 36px rgba(7,25,65,.08)}
-h1{margin:0 0 .75rem;font-size:clamp(2.5rem,9vw,3.75rem);line-height:1.05;letter-spacing:-.02em;font-weight:800;color:var(--navy)}
-p{margin:0;font-size:1.25rem;color:var(--ink)}
-.bar{display:block;width:3.5rem;height:.3rem;border-radius:.3rem;background:var(--yellow);margin:0 0 1.25rem}
-footer{margin-top:1.5rem;font-size:.9375rem;color:var(--ink)}
+html{color-scheme:light only;background:#f6f3ec}
+body{margin:0;min-height:100svh;position:relative;overflow:hidden;color:#0d3b35;display:grid;grid-template-rows:auto 1fr auto;justify-items:stretch;
+font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+background:
+radial-gradient(70% 60% at 50% 45%,#fbf9f4 0%,#f6f3ec 55%,#ece6d9 100%);
+-webkit-font-smoothing:antialiased}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:clamp(.9rem,2.4vh,1.4rem) clamp(1.1rem,4vw,3rem);border-bottom:1px solid rgba(13,59,53,.22)}
+.top::after{content:"";position:absolute;left:clamp(1.1rem,4vw,3rem);right:clamp(1.1rem,4vw,3rem);bottom:-5px;height:3px;border-top:1px solid rgba(13,59,53,.22)}
+.brand{display:flex;align-items:center;gap:.6rem;color:#0d4f47}
+.brand .mark{width:2.1rem;height:2.1rem}
+.brand b{font-weight:700;font-size:1.25rem;letter-spacing:.01em}
+.kicker,.live,.tick,.pill,.back{font-family:"Arial Narrow","Nimbus Sans Narrow","Roboto Condensed","Liberation Sans Narrow","Helvetica Neue",Arial,sans-serif}
+.kicker{font-size:.95rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:#1d5a52}
+.live{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .8rem .38rem .65rem;border-radius:999px;background:#c8102e;color:#fff;font-size:.9rem;font-weight:700;letter-spacing:.2em}
+.live i{width:.55rem;height:.55rem;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pulse 1.8s ease-out infinite}
+main{position:relative;z-index:2;display:grid;place-items:center;text-align:center;padding:2rem clamp(1rem,4vw,3rem)}
+.globe{position:absolute;left:50%;top:50%;width:min(96vw,104vh,62rem);aspect-ratio:1;transform:translate(-50%,-50%);color:#0f5b52;opacity:.34;z-index:-1;pointer-events:none}
+.globe svg{width:100%;height:100%;overflow:visible}
+.m{animation:mer 90s linear infinite}
+@keyframes mer{0%{rx:0px;opacity:0}7%{opacity:1}50%{rx:400px;opacity:1}93%{opacity:1}100%{rx:0px;opacity:0}}
+.copy{position:relative;padding:1.2rem 0}
+h1{margin:0;font-weight:700;font-size:clamp(4.2rem,17vw,13.5rem);line-height:.9;letter-spacing:-.025em;color:#0b3b34;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.rule{display:flex;align-items:center;justify-content:center;gap:clamp(.8rem,2vw,1.4rem);margin:clamp(1.2rem,3.5vh,2.2rem) auto 0;width:min(46rem,92%)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:#0d3b35;opacity:.55}
+.strap{margin:0;font-style:italic;font-size:clamp(1.2rem,3vw,2rem);color:#123f38;white-space:nowrap}
+.pill{display:inline-block;margin:clamp(1.6rem,4.5vh,2.6rem) 0 0;padding:.55rem 1.3rem .5rem;border:1.5px solid #0d3b35;border-radius:999px;font-size:1rem;font-weight:700;letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;color:#0d3b35;background:rgba(246,243,236,.72)}
+.nf{margin:0 0 1rem;font-size:1rem;letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;font-weight:700;color:#9e0c24}
+.back{display:inline-block;margin-top:clamp(1.6rem,4.5vh,2.6rem);padding:.7rem 1.6rem .65rem;border-radius:999px;background:#0d3b35;color:#f8f5ee;text-decoration:none;font-size:1rem;font-weight:700;letter-spacing:.22em;text-indent:.22em;text-transform:uppercase}
+.back:hover{background:#14564d}
+.back:focus-visible{outline:3px solid #c8102e;outline-offset:4px}
+.tick{position:relative;z-index:3;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);background:#0d3b35;color:#f6f3ec;border-top:4px solid #c8102e;padding:.95rem 0}
+.track{display:flex;width:max-content;padding-left:0;animation:scroll 38s linear infinite}{display:flex;width:max-content;animation:scroll 38s linear infinite}
+.track span{display:inline-flex;align-items:center;white-space:nowrap;font-size:clamp(1rem,1.8vw,1.25rem);font-weight:600;letter-spacing:.26em;text-transform:uppercase;padding-right:0}
+.track b{font-weight:600;padding:0 1.6rem}
+.track i{display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:#ff5a6e;font-style:normal}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.75)}70%{box-shadow:0 0 0 7px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+@media (max-width:34rem){
+.kicker{display:none}
+.top{justify-content:space-between}
+.globe{width:min(128vw,66vh)}
+.strap{font-size:1.25rem}
+h1{font-size:clamp(3.6rem,17.5vw,5.2rem)}
+.rule{width:min(46rem,96%)}
+.rule{gap:.7rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.m{rx:120px}}
 </style>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
+<header class="top">
+<div class="brand"><svg class="mark" aria-hidden="true" viewBox="0 0 64 64">
+<g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+<circle cx="27" cy="37" r="19"/>
+<path d="M8.5 37h37M27 18c-7 6-7 32 0 38M27 18c7 6 7 32 0 38"/>
+<path d="M12 27.5h30M12 46.5h30"/>
+<path d="M47 20a14 14 0 0 1 0 20" opacity=".9"/>
+<path d="M52 13a23 23 0 0 1 0 34" opacity=".55"/>
+</g>
+<circle cx="45" cy="30" r="3.2" fill="#d7263d"/>
+</svg><b>Globewire</b></div>
+<span class="kicker">Global news aggregator</span>
+<span class="live"><i aria-hidden="true"></i>LIVE</span>
+</header>
 <main>
-<span class="bar" aria-hidden="true"></span>
+<div class="globe" aria-hidden="true"><svg viewBox="0 0 1000 1000">
+<defs><clipPath id="gc"><circle cx="500" cy="500" r="398"/></clipPath>
+<radialGradient id="gf" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#0f5b52" stop-opacity=".05"/><stop offset=".75" stop-color="#0f5b52" stop-opacity=".02"/><stop offset="1" stop-color="#0f5b52" stop-opacity=".10"/></radialGradient></defs>
+<circle cx="500" cy="500" r="400" fill="url(#gf)"/>
+<circle cx="500" cy="500" r="400" fill="none" stroke="currentColor" stroke-width="2.4"/>
+<circle cx="500" cy="500" r="426" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 9" opacity=".55"/>
+<g clip-path="url(#gc)" fill="none" stroke="currentColor" stroke-width="1.5">
+<ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:0.00s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-11.25s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-22.50s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-33.75s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-45.00s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-56.25s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-67.50s"/><ellipse class="m" cx="500" cy="500" rx="0" ry="400" style="animation-delay:-78.75s"/>
+<ellipse cx="500" cy="846.4" rx="200.0" ry="32.0"/><ellipse cx="500" cy="700.0" rx="346.4" ry="55.4"/><ellipse cx="500" cy="300.0" rx="346.4" ry="55.4"/><ellipse cx="500" cy="153.6" rx="200.0" ry="32.0"/><line x1="100" y1="500" x2="900" y2="500"/>
+</g></svg></div>
+<div class="copy">
+<p class="nf">Error 404</p>
 <h1>Globewire</h1>
-<p>Global news, coming soon.</p>
+<div class="rule"><p class="strap">This story isn&rsquo;t on the wire.</p></div>
+<a class="back" href="/">Back to Globewire</a>
+</div>
 </main>
-
+<div class="tick"><p class="sr">Local, regional, national, global. Coming soon.</p><div class="track" aria-hidden="true"><span><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i></span><span><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i></span></div></div>
 </body>
 </html>
