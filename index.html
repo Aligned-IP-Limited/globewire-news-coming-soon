@@ -10,10 +10,15 @@
 <meta name="theme-color" content="#f6f3ec">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
+/* Self-hosted Libre Baskerville and Roboto Condensed (SIL Open Font License 1.1, see fonts/OFL-*.txt). Latin subset, used weights only. */
+@font-face{font-family:"Libre Baskerville";src:url("/fonts/libre-baskerville-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Libre Baskerville";src:url("/fonts/libre-baskerville-italic-400.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Roboto Condensed";src:url("/fonts/roboto-condensed-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Roboto Condensed";src:url("/fonts/roboto-condensed-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 *,*::before,*::after{box-sizing:border-box}
 html{color-scheme:light only;background:#f6f3ec}
 body{margin:0;min-height:100svh;position:relative;overflow:hidden;color:#0d3b35;display:grid;grid-template-rows:auto 1fr auto;justify-items:stretch;
-font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+font-family:"Libre Baskerville","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
 background:
 radial-gradient(70% 60% at 50% 45%,#fbf9f4 0%,#f6f3ec 55%,#ece6d9 100%);
 -webkit-font-smoothing:antialiased}
@@ -23,7 +28,7 @@ radial-gradient(70% 60% at 50% 45%,#fbf9f4 0%,#f6f3ec 55%,#ece6d9 100%);
 .brand{display:flex;align-items:center;gap:.6rem;color:#0d4f47}
 .brand .mark{width:2.1rem;height:2.1rem}
 .brand b{font-weight:700;font-size:1.25rem;letter-spacing:.01em}
-.kicker,.live,.tick,.pill,.back{font-family:"Arial Narrow","Nimbus Sans Narrow","Roboto Condensed","Liberation Sans Narrow","Helvetica Neue",Arial,sans-serif}
+.kicker,.live,.tick,.pill,.back{font-family:"Roboto Condensed","Arial Narrow","Nimbus Sans Narrow","Liberation Sans Narrow","Helvetica Neue",Arial,sans-serif}
 .kicker{font-size:.95rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:#1d5a52}
 .live{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .8rem .38rem .65rem;border-radius:999px;background:#c8102e;color:#fff;font-size:.9rem;font-weight:700;letter-spacing:.2em}
 .live i{width:.55rem;height:.55rem;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pulse 1.8s ease-out infinite}
@@ -59,6 +64,7 @@ h1{font-size:clamp(3.6rem,17.5vw,5.2rem)}
 .rule{width:min(46rem,96%)}
 .rule{gap:.7rem}
 }
+footer{position:relative;z-index:3;margin:0;padding:.5rem 1rem .55rem;text-align:center;background:#ece6d9;color:#0d3b35;font-family:"Roboto Condensed","Arial Narrow","Nimbus Sans Narrow","Liberation Sans Narrow","Helvetica Neue",Arial,sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.m{rx:120px}}
 </style>
 </head>
@@ -96,5 +102,6 @@ h1{font-size:clamp(3.6rem,17.5vw,5.2rem)}
 </div>
 </main>
 <div class="tick"><p class="sr">Local, regional, national, global. Coming soon.</p><div class="track" aria-hidden="true"><span><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i></span><span><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i><b>Local</b><i></i><b>Regional</b><i></i><b>National</b><i></i><b>Global</b><i></i><b>Coming soon</b><i></i></span></div></div>
+<footer>Powered by Aligned IP Limited</footer>
 </body>
 </html>
